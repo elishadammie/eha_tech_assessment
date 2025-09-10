@@ -1,0 +1,30 @@
+
+<!doctype html>
+<html>
+  <head>
+    <title>COVID Prediction Demo</title>
+  </head>
+  <body>
+    <h2>COVID Prediction Demo</h2>
+    <form action="/predict" method="post">
+      Age: <input type="text" name="Age"><br><br>
+      Sex: <select name="Sex">
+        <option>MALE</option>
+        <option>FEMALE</option>
+        <option>OTHER</option>
+        <option>UNKNOWN</option>
+      </select><br><br>
+      Cough: <select name="Cough">
+        <option>YES</option>
+        <option>NO</option>
+        <option>UNKNOWN</option>
+      </select><br><br>
+      Fever: <select name="Fever">
+        <option>YES</option>
+        <option>NO</option>
+        <option>UNKNOWN</option>
+      </select><br><br>
+      <input type="submit" value="Predict">
+    </form>
+  </body>
+</html>

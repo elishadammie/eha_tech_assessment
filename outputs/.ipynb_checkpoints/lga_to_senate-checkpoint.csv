@@ -1,0 +1,771 @@
+state,lga,senatorial_district,sen_code
+Adamawa,Demsa,Adamawa South,SD/005/AD
+Adamawa,Fufore,Adamawa Central,SD/006/AD
+Adamawa,Ganye,Adamawa South,SD/005/AD
+Adamawa,Gerfi,Adamawa Central,SD/006/AD
+Adamawa,Guyuk,Adamawa South,SD/005/AD
+Adamawa,Hong,Adamawa Central,SD/006/AD
+Adamawa,Jada,Adamawa South,SD/005/AD
+Adamawa,Lamurde,Adamawa South,SD/005/AD
+Adamawa,Madagali,Adamawa North,SD/004/AD
+Adamawa,Maiha,Adamawa North,SD/004/AD
+Adamawa,Mayo-Belwa,Adamawa South,SD/005/AD
+Adamawa,Michika,Adamawa North,SD/004/AD
+Adamawa,Mubi North,Adamawa North,SD/004/AD
+Adamawa,Mubi South,Adamawa North,SD/004/AD
+Adamawa,Numan,Adamawa South,SD/005/AD
+Adamawa,Shelleng,Adamawa South,SD/005/AD
+Adamawa,Song,Adamawa Central,SD/006/AD
+Adamawa,Toungo,Adamawa South,SD/005/AD
+Adamawa,Yola North,Adamawa Central,SD/006/AD
+Adamawa,Yola South,Adamawa Central,SD/006/AD
+Akwa Ibom,Abak,Akwa Ibom North West,SD/008/AK
+Akwa Ibom,Eastern Obolo,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Eket,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Esit Eket,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Essien Udim,Akwa Ibom North West,SD/008/AK
+Akwa Ibom,Etim Ekpo,Akwa Ibom North West,SD/008/AK
+Akwa Ibom,Etinan,Akwa Ibom North East,SD/007/AK
+Akwa Ibom,Ibeno,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Ibesikpo Asutan,Akwa Ibom North East,SD/007/AK
+Akwa Ibom,Ibiono Ibom,Akwa Ibom North East,SD/007/AK
+Akwa Ibom,Ika,Akwa Ibom North West,SD/008/AK
+Akwa Ibom,Ikono,Akwa Ibom North West,SD/008/AK
+Akwa Ibom,Ikot Abasi,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Ikot Ekpene,Akwa Ibom North West,SD/008/AK
+Akwa Ibom,Ini,Akwa Ibom North West,SD/008/AK
+Akwa Ibom,Itu,Akwa Ibom North East,SD/007/AK
+Akwa Ibom,Mbo,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Mkpat Enin,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Nsit Atai,Akwa Ibom North East,SD/007/AK
+Akwa Ibom,Nsit Ibom,Akwa Ibom North East,SD/007/AK
+Akwa Ibom,Nsit Ubium,Akwa Ibom North East,SD/007/AK
+Akwa Ibom,Obot Akara,Akwa Ibom North West,SD/008/AK
+Akwa Ibom,Okobo,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Onna,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Oron,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Oruk Anam,Akwa Ibom North West,SD/008/AK
+Akwa Ibom,Udung Uko,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Ukanafun,Akwa Ibom North West,SD/008/AK
+Akwa Ibom,Uruan,Akwa Ibom North East,SD/007/AK
+Akwa Ibom,Urue Offong/Oruko,Akwa Ibom South,SD/009/AK
+Akwa Ibom,Uyo,Akwa Ibom North East,SD/007/AK
+Anambra,Aguata,Anambra South,SD/012/AN
+Anambra,Anambra East,Anambra North,SD/010/AN
+Anambra,Anambra West,Anambra North,SD/010/AN
+Anambra,Anaocha,Anambra Central,SD/011/AN
+Anambra,Awka North,Anambra Central,SD/011/AN
+Anambra,Awka South,Anambra Central,SD/011/AN
+Anambra,Ayamelum,Anambra North,SD/010/AN
+Anambra,Dunukofia,Anambra Central,SD/011/AN
+Anambra,Ekwusigo,Anambra South,SD/012/AN
+Anambra,Idemili North,Anambra Central,SD/011/AN
+Anambra,Idemili South,Anambra Central,SD/011/AN
+Anambra,Ihiala,Anambra South,SD/012/AN
+Anambra,Njikoka,Anambra Central,SD/011/AN
+Anambra,Nnewi North,Anambra South,SD/012/AN
+Anambra,Nnewi South,Anambra South,SD/012/AN
+Anambra,Ogbaru,Anambra North,SD/010/AN
+Anambra,Onitsha North,Anambra North,SD/010/AN
+Anambra,Onitsha South,Anambra North,SD/010/AN
+Anambra,Orumba North,Anambra South,SD/012/AN
+Anambra,Orumba South,Anambra South,SD/012/AN
+Anambra,Oyi,Anambra North,SD/010/AN
+Bauchi,Alkaleri,Bauchi South,SD/013/BA
+Bauchi,Bauchi,Bauchi South,SD/013/BA
+Bauchi,Bogoro,Bauchi South,SD/013/BA
+Bauchi,Damban,Bauchi Central,SD/014/BA
+Bauchi,Darazo,Bauchi Central,SD/014/BA
+Bauchi,Dass,Bauchi South,SD/013/BA
+Bauchi,Gamawa,Bauchi North,SD/015/BA
+Bauchi,Ganjuwa,Bauchi Central,SD/014/BA
+Bauchi,Giade,Bauchi North,SD/015/BA
+Bauchi,Itas-Gadau,Bauchi North,SD/015/BA
+Bauchi,Jama’Are,Bauchi North,SD/015/BA
+Bauchi,Katagum,Bauchi North,SD/015/BA
+Bauchi,Kirfi,Bauchi South,SD/013/BA
+Bauchi,Misau,Bauchi Central,SD/014/BA
+Bauchi,Ningi,Bauchi Central,SD/014/BA
+Bauchi,Shira,Bauchi North,SD/015/BA
+Bauchi,Tafawa Balewa,Bauchi South,SD/013/BA
+Bauchi,Toro,Bauchi South,SD/013/BA
+Bauchi,Warji,Bauchi Central,SD/014/BA
+Bauchi,Zaki,Bauchi North,SD/015/BA
+Bayelsa,Brass,Bayelsa East,SD/016/BY
+Bayelsa,Ekeremor,Bayelsa West,SD/018/BY
+Bayelsa,Kolokuma/Opokuma,Bayelsa Central,SD/017/BY
+Bayelsa,Nembe,Bayelsa East,SD/016/BY
+Bayelsa,Ogbia,Bayelsa East,SD/016/BY
+Bayelsa,Sagbama,Bayelsa West,SD/018/BY
+Bayelsa,Southern Ijaw,Bayelsa Central,SD/017/BY
+Bayelsa,Yenagoa,Bayelsa Central,SD/017/BY
+Benue,Ado,Benue South,SD/021/BN
+Benue,Agatu,Benue South,SD/021/BN
+Benue,Apa,Benue South,SD/021/BN
+Benue,Buruku,Benue North West,SD/020/BN
+Benue,Gboko,Benue North West,SD/020/BN
+Benue,Guma,Benue North West,SD/020/BN
+Benue,Gwer-East,Benue North West,SD/020/BN
+Benue,Gwer-West,Benue North West,SD/020/BN
+Benue,Katsina-Ala,Benue North East,SD/019/BN
+Benue,Konshisha,Benue North East,SD/019/BN
+Benue,Kwande,Benue North East,SD/019/BN
+Benue,Logo,Benue North East,SD/019/BN
+Benue,Markurdi,Benue North West,SD/020/BN
+Benue,Obi,Benue South,SD/021/BN
+Benue,Ogbadibo,Benue South,SD/021/BN
+Benue,Ohimini,Benue South,SD/021/BN
+Benue,Oju,Benue South,SD/021/BN
+Benue,Okpokwu,Benue South,SD/021/BN
+Benue,Otukpo,Benue South,SD/021/BN
+Benue,Tarka,Benue North West,SD/020/BN
+Benue,Ukum,Benue North East,SD/019/BN
+Benue,Ushongo,Benue North East,SD/019/BN
+Benue,Vandeikya,Benue North East,SD/019/BN
+Borno,Abadam,Borno North,SD/022/BO
+Borno,Askira/Uba,Borno South,SD/024/BO
+Borno,Bama,Borno Central,SD/023/BO
+Borno,Bayo,Borno South,SD/024/BO
+Borno,Biu,Borno South,SD/024/BO
+Borno,Chibok,Borno South,SD/024/BO
+Borno,Damaboa,Borno South,SD/024/BO
+Borno,Dikwa,Borno Central,SD/023/BO
+Borno,Gubio,Borno North,SD/022/BO
+Borno,Guzamala,Borno North,SD/022/BO
+Borno,Gwoza,Borno South,SD/024/BO
+Borno,Hawul,Borno South,SD/024/BO
+Borno,Jere,Borno Central,SD/023/BO
+Borno,Kaga,Borno Central,SD/023/BO
+Borno,Kala Balge,Borno Central,SD/023/BO
+Borno,Konduga,Borno Central,SD/023/BO
+Borno,Kukawa,Borno North,SD/022/BO
+Borno,Kwaya,Borno South,SD/024/BO
+Borno,Mafa,Borno Central,SD/023/BO
+Borno,Magumeri,Borno North,SD/022/BO
+Borno,Marte,Borno North,SD/022/BO
+Borno,Metropolitan,Borno Central,SD/023/BO
+Borno,Mobbar,Borno North,SD/022/BO
+Borno,Moguno,Borno North,SD/022/BO
+Borno,Ngala,Borno Central,SD/023/BO
+Borno,Nganza,Borno North,SD/022/BO
+Borno,Shani,Borno South,SD/024/BO
+Cross River,Abi,Cross River Central,SD/026/CR
+Cross River,Akamkpa,Cross River South,SD/027/CR
+Cross River,Akpabuyo,Cross River South,SD/027/CR
+Cross River,Bakassi,Cross River South,SD/027/CR
+Cross River,Bekwarra,Cross River North,SD/025/CR
+Cross River,Biase,Cross River North,SD/025/CR
+Cross River,Boki,Cross River Central,SD/026/CR
+Cross River,Calabar Municipal,Cross River South,SD/027/CR
+Cross River,Calabar South,Cross River South,SD/027/CR
+Cross River,Etung,Cross River Central,SD/026/CR
+Cross River,Ikom,Cross River Central,SD/026/CR
+Cross River,Obanliku,Cross River North,SD/025/CR
+Cross River,Obubra,Cross River Central,SD/026/CR
+Cross River,Obudu,Cross River North,SD/025/CR
+Cross River,Odukpani,Cross River South,SD/027/CR
+Cross River,Ogoja,Cross River North,SD/025/CR
+Cross River,Yakurr,Cross River Central,SD/026/CR
+Cross River,Yala,Cross River North,SD/025/CR
+Delta,Aniocha North,Delta North,SD/029/DT
+Delta,Aniocha South,Delta North,SD/029/DT
+Delta,Bomadi,Delta South,SD/030/DT
+Delta,Burutu,Delta South,SD/030/DT
+Delta,Ethiope East,Delta Central,SD/028/DT
+Delta,Ethiope West,Delta Central,SD/028/DT
+Delta,Ika North-East,Delta North,SD/029/DT
+Delta,Ika South,Delta North,SD/029/DT
+Delta,Isoko North,Delta South,SD/030/DT
+Delta,Isoko South,Delta South,SD/030/DT
+Delta,Ndokwa East,Delta North,SD/029/DT
+Delta,Ndokwa West,Delta North,SD/029/DT
+Delta,Okpe,Delta Central,SD/028/DT
+Delta,Oshimili North,Delta North,SD/029/DT
+Delta,Oshimili South,Delta North,SD/029/DT
+Delta,Patani,Delta South,SD/030/DT
+Delta,Sapele,Delta Central,SD/028/DT
+Delta,Udu,Delta Central,SD/028/DT
+Delta,Ugheli South,Delta Central,SD/028/DT
+Delta,Ughelli North,Delta Central,SD/028/DT
+Delta,Ukwuani,Delta North,SD/029/DT
+Delta,Uvwie,Delta Central,SD/028/DT
+Delta,Warri North,Delta South,SD/030/DT
+Delta,Warri South,Delta South,SD/030/DT
+Delta,Warri South West,Delta South,SD/030/DT
+Ebonyi,Abakaliki,Ebonyi North,SD/031/EB
+Ebonyi,Afikpo North,Ebonyi South,SD/033/EB
+Ebonyi,Afikpo South,Ebonyi South,SD/033/EB
+Ebonyi,Ebonyi,Ebonyi North,SD/031/EB
+Ebonyi,Ezza North,Ebonyi Central,SD/032/EB
+Ebonyi,Ezza South,Ebonyi Central,SD/032/EB
+Ebonyi,Ikwo,Ebonyi Central,SD/032/EB
+Ebonyi,Ishielu,Ebonyi Central,SD/032/EB
+Ebonyi,Ivo,Ebonyi South,SD/033/EB
+Ebonyi,Izzi,Ebonyi North,SD/031/EB
+Ebonyi,Ohaozara,Ebonyi South,SD/033/EB
+Ebonyi,Ohaukwu,Ebonyi North,SD/031/EB
+Ebonyi,Onicha,Ebonyi South,SD/033/EB
+Edo,Akoko Edo,Edo North,SD/035/ED
+Edo,Egor,Edo South,SD/036/ED
+Edo,Esan Central,Edo Central,SD/034/ED
+Edo,Esan North East,Edo Central,SD/034/ED
+Edo,Esan South East,Edo Central,SD/034/ED
+Edo,Esan West,Edo Central,SD/034/ED
+Edo,Etsako Central,Edo North,SD/035/ED
+Edo,Etsako East,Edo North,SD/035/ED
+Edo,Etsako West,Edo North,SD/035/ED
+Edo,Igueben,Edo Central,SD/034/ED
+Edo,Ikpoba Okha,Edo South,SD/036/ED
+Edo,Oredo,Edo South,SD/036/ED
+Edo,Orhionmwon,Edo South,SD/036/ED
+Edo,Ovia North East,Edo South,SD/036/ED
+Edo,Ovia South West,Edo South,SD/036/ED
+Edo,Owan East,Edo North,SD/035/ED
+Edo,Owan West,Edo North,SD/035/ED
+Edo,Uhunmwode,Edo South,SD/036/ED
+Ekiti,Ado Ekiti,Ekiti Central,SD/038/EK
+Ekiti,Efon,Ekiti Central,SD/038/EK
+Ekiti,Ekiti East,Ekiti South,SD/039/EK
+Ekiti,Ekiti South West,Ekiti South,SD/039/EK
+Ekiti,Ekiti West,Ekiti Central,SD/038/EK
+Ekiti,Emure,Ekiti South,SD/039/EK
+Ekiti,Gbonyin,Ekiti South,SD/039/EK
+Ekiti,Ido/Osi,Ekiti North,SD/037/EK
+Ekiti,Ijero,Ekiti Central,SD/038/EK
+Ekiti,Ikere,Ekiti South,SD/039/EK
+Ekiti,Ikole,Ekiti North,SD/037/EK
+Ekiti,Ilejemeje,Ekiti North,SD/037/EK
+Ekiti,Irepodun/Ifelodun,Ekiti Central,SD/038/EK
+Ekiti,Ise/Orun,Ekiti South,SD/039/EK
+Ekiti,Moba,Ekiti North,SD/037/EK
+Ekiti,Oye,Ekiti North,SD/037/EK
+Enugu,Aniniri,Enugu West,SD/041/EN
+Enugu,Awgu,Enugu West,SD/041/EN
+Enugu,Enugu East,Enugu East,SD/040/EN
+Enugu,Enugu North,Enugu East,SD/040/EN
+Enugu,Enugu South,Enugu East,SD/040/EN
+Enugu,Ezeagu,Enugu West,SD/041/EN
+Enugu,Igbo-Etiti,Enugu North,SD/042/EN
+Enugu,Igbo-Eze North,Enugu North,SD/042/EN
+Enugu,Igo-Eze South,Enugu North,SD/042/EN
+Enugu,Isi-Uzo,Enugu East,SD/040/EN
+Enugu,Nkanu East,Enugu East,SD/040/EN
+Enugu,Nkanu West,Enugu East,SD/040/EN
+Enugu,Nsukka,Enugu North,SD/042/EN
+Enugu,Oji River,Enugu West,SD/041/EN
+Enugu,Udenu,Enugu North,SD/042/EN
+Enugu,Udi,Enugu West,SD/041/EN
+Enugu,Uzo Uwani,Enugu North,SD/042/EN
+Fct,Abaji Area Council,Federal Capital Territory,SD/109/FCT
+Fct,Bwari Area Council,Federal Capital Territory,SD/109/FCT
+Fct,Gwagwa Area Council,Federal Capital Territory,SD/109/FCT
+Fct,Kuje Area Council,Federal Capital Territory,SD/109/FCT
+Fct,Kwali Area Council,Federal Capital Territory,SD/109/FCT
+Fct,Municipal Area Council,Federal Capital Territory,SD/109/FCT
+Gombe,Akko,Gombe Central,SD/043/GM
+Gombe,Balanga,Gombe South,SD/044/GM
+Gombe,Billiri,Gombe South,SD/044/GM
+Gombe,Dukku,Gombe North,SD/045/GM
+Gombe,Funakaye,Gombe North,SD/045/GM
+Gombe,Gombe,Gombe North,SD/045/GM
+Gombe,Kaltungo,Gombe South,SD/044/GM
+Gombe,Kwami,Gombe North,SD/045/GM
+Gombe,Nafada,Gombe North,SD/045/GM
+Gombe,Shongom,Gombe South,SD/044/GM
+Gombe,Yamaltu/Deba,Gombe Central,SD/043/GM
+Imo,Aboh Mbaise,Imo East,SD/046/IM
+Imo,Ahiazu Mbaise,Imo East,SD/046/IM
+Imo,Ehime Mbano,Imo North,SD/048/IM
+Imo,Ezinihitte,Imo East,SD/046/IM
+Imo,Ideato North,Imo West,SD/047/IM
+Imo,Ideato South,Imo West,SD/047/IM
+Imo,Ihite/Uboma,Imo North,SD/048/IM
+Imo,Ikeduru,Imo East,SD/046/IM
+Imo,Isiala Mbano,Imo North,SD/048/IM
+Imo,Isu,Imo West,SD/047/IM
+Imo,Mbaitoli,Imo East,SD/046/IM
+Imo,Ngor Okpala,Imo East,SD/046/IM
+Imo,Njaba,Imo West,SD/047/IM
+Imo,Nkwere,Imo West,SD/047/IM
+Imo,Nwangele,Imo West,SD/047/IM
+Imo,Obowo,Imo North,SD/048/IM
+Imo,Oguta,Imo West,SD/047/IM
+Imo,Ohaji/Egbema,Imo West,SD/047/IM
+Imo,Okigwe,Imo North,SD/048/IM
+Imo,Onuimo,Imo North,SD/048/IM
+Imo,Orlu,Imo West,SD/047/IM
+Imo,Orsu,Imo West,SD/047/IM
+Imo,Oru East,Imo West,SD/047/IM
+Imo,Oru West,Imo West,SD/047/IM
+Imo,Owerri Municipal,Imo East,SD/046/IM
+Imo,Owerri North,Imo East,SD/046/IM
+Imo,Owerri West,Imo East,SD/046/IM
+Jigawa,Auyo,Jigawa North – East,SD/050/JG
+Jigawa,Babura,Jigawa North - West,SD/051/JG
+Jigawa,Birnin Kudu,Jigawa South – West,SD/049/JG
+Jigawa,Birniwa,Jigawa North – East,SD/050/JG
+Jigawa,Buji,Jigawa South – West,SD/049/JG
+Jigawa,Dutse,Jigawa South – West,SD/049/JG
+Jigawa,Gagara,Jigawa North - West,SD/051/JG
+Jigawa,Garki,Jigawa North - West,SD/051/JG
+Jigawa,Gume,Jigawa North - West,SD/051/JG
+Jigawa,Guri,Jigawa North – East,SD/050/JG
+Jigawa,Gwaram,Jigawa South – West,SD/049/JG
+Jigawa,Gwiwa,Jigawa North - West,SD/051/JG
+Jigawa,Hadejia,Jigawa North – East,SD/050/JG
+Jigawa,Jaun,Jigawa South – West,SD/049/JG
+Jigawa,K/Hausa,Jigawa North – East,SD/050/JG
+Jigawa,K/Kasamma,Jigawa North – East,SD/050/JG
+Jigawa,Kaugama,Jigawa North – East,SD/050/JG
+Jigawa,Kazaure,Jigawa North - West,SD/051/JG
+Jigawa,Kiyawa,Jigawa South – West,SD/049/JG
+Jigawa,M/Madori,Jigawa North – East,SD/050/JG
+Jigawa,Maigatar,Jigawa North - West,SD/051/JG
+Jigawa,Miga,Jigawa South – West,SD/049/JG
+Jigawa,Ringin,Jigawa North - West,SD/051/JG
+Jigawa,Roni,Jigawa North - West,SD/051/JG
+Jigawa,S/Tankar,Jigawa North - West,SD/051/JG
+Jigawa,Taura,Jigawa North - West,SD/051/JG
+Jigawa,Yankwashi,Jigawa North - West,SD/051/JG
+Kaduna,Birnin Gwari,Kaduna Central,SD/053/KD
+Kaduna,Chikun,Kaduna Central,SD/053/KD
+Kaduna,Giwa,Kaduna Central,SD/053/KD
+Kaduna,Igabi,Kaduna Central,SD/053/KD
+Kaduna,Ikara,Kaduna North,SD/052/KD
+Kaduna,Jaba,Kaduna South,SD/054/KD
+Kaduna,Jema’A,Kaduna South,SD/054/KD
+Kaduna,Kachia,Kaduna South,SD/054/KD
+Kaduna,Kaduna North,Kaduna Central,SD/053/KD
+Kaduna,Kaduna South,Kaduna Central,SD/053/KD
+Kaduna,Kagarko,Kaduna South,SD/054/KD
+Kaduna,Kajuru,Kaduna Central,SD/053/KD
+Kaduna,Kaura,Kaduna South,SD/054/KD
+Kaduna,Kubau,Kaduna North,SD/052/KD
+Kaduna,Kudan,Kaduna North,SD/052/KD
+Kaduna,Lere,Kaduna North,SD/052/KD
+Kaduna,Makarfi,Kaduna North,SD/052/KD
+Kaduna,Sabon Gari,Kaduna North,SD/052/KD
+Kaduna,Sanga,Kaduna South,SD/054/KD
+Kaduna,Soba,Kaduna North,SD/052/KD
+Kaduna,Zangon,Kaduna South,SD/054/KD
+Kaduna,Zaria,Kaduna North,SD/052/KD
+Kano,Ajingi,Kano South,SD/057/KN
+Kano,Albasu,Kano South,SD/057/KN
+Kano,Bagwai,Kano North,SD/056/KN
+Kano,Bebeji,Kano South,SD/057/KN
+Kano,Bichi,Kano North,SD/056/KN
+Kano,Bunkure,Kano South,SD/057/KN
+Kano,Dala,Kano Central,SD/055/KN
+Kano,Danbatta,Kano North,SD/056/KN
+Kano,Dawakin,Kano Central,SD/055/KN
+Kano,Dawakin,Kano North,SD/056/KN
+Kano,Doguwa,Kano South,SD/057/KN
+Kano,Fagge,Kano Central,SD/055/KN
+Kano,Gabasawa,Kano North,SD/056/KN
+Kano,Garko,Kano South,SD/057/KN
+Kano,Garum Mallam,Kano Central,SD/055/KN
+Kano,Gaya,Kano South,SD/057/KN
+Kano,Gezawa,Kano Central,SD/055/KN
+Kano,Gwale,Kano Central,SD/055/KN
+Kano,Gwarzo,Kano North,SD/056/KN
+Kano,Kabo,Kano North,SD/056/KN
+Kano,Kano Municipal,Kano Central,SD/055/KN
+Kano,Karaye,Kano North,SD/056/KN
+Kano,Kibiya,Kano South,SD/057/KN
+Kano,Kiru,Kano South,SD/057/KN
+Kano,Kumbotso,Kano Central,SD/055/KN
+Kano,Kunchi,Kano North,SD/056/KN
+Kano,Kura,Kano Central,SD/055/KN
+Kano,Madobi,Kano Central,SD/055/KN
+Kano,Makoda,Kano North,SD/056/KN
+Kano,Minjibir,Kano Central,SD/055/KN
+Kano,Nassarawa,Kano Central,SD/055/KN
+Kano,Rano,Kano South,SD/057/KN
+Kano,Rimi Gado,Kano North,SD/056/KN
+Kano,Rogo,Kano South,SD/057/KN
+Kano,Shanono,Kano North,SD/056/KN
+Kano,Sumaila,Kano South,SD/057/KN
+Kano,Takai,Kano South,SD/057/KN
+Kano,Tarauni,Kano Central,SD/055/KN
+Kano,Tofa,Kano North,SD/056/KN
+Kano,Tsanyawa,Kano North,SD/056/KN
+Kano,Tudun Wada,Kano South,SD/057/KN
+Kano,Ungogo,Kano Central,SD/055/KN
+Kano,Warawa,Kano Central,SD/055/KN
+Kano,Wudil,Kano South,SD/057/KN
+Katsina,Bakori,Katsina South,SD/059/KT
+Katsina,Batagarawa,Katsina Central,SD/060/KT
+Katsina,Batsari,Katsina Central,SD/060/KT
+Katsina,Baure,Katsina North,SD/058/KT
+Katsina,Bindawa,Katsina North,SD/058/KT
+Katsina,Charanchi,Katsina Central,SD/060/KT
+Katsina,Dandume,Katsina South,SD/059/KT
+Katsina,Danja,Katsina South,SD/059/KT
+Katsina,Danmusa,Katsina Central,SD/060/KT
+Katsina,Daura,Katsina North,SD/058/KT
+Katsina,Dutsi,Katsina North,SD/058/KT
+Katsina,Dutsin-Ma,Katsina Central,SD/060/KT
+Katsina,Faskari,Katsina South,SD/059/KT
+Katsina,Funtua,Katsina South,SD/059/KT
+Katsina,Ingawa,Katsina North,SD/058/KT
+Katsina,Jibia,Katsina Central,SD/060/KT
+Katsina,Kafur,Katsina South,SD/059/KT
+Katsina,Kaita,Katsina Central,SD/060/KT
+Katsina,Kankara,Katsina South,SD/059/KT
+Katsina,Kankia,Katsina North,SD/058/KT
+Katsina,Katsina,Katsina Central,SD/060/KT
+Katsina,Kurfi,Katsina Central,SD/060/KT
+Katsina,Kusada,Katsina North,SD/058/KT
+Katsina,Maiadua,Katsina North,SD/058/KT
+Katsina,Malumefashi,Katsina South,SD/059/KT
+Katsina,Mani,Katsina North,SD/058/KT
+Katsina,Mashi,Katsina North,SD/058/KT
+Katsina,Matazu,Katsina South,SD/059/KT
+Katsina,Musawa,Katsina South,SD/059/KT
+Katsina,Rimi,Katsina Central,SD/060/KT
+Katsina,Sabuwa,Katsina South,SD/059/KT
+Katsina,Safana,Katsina Central,SD/060/KT
+Katsina,Sandamu,Katsina North,SD/058/KT
+Katsina,Zango,Katsina North,SD/058/KT
+Kebbi,Aleiro,Kebbi Central,SD/062/KB
+Kebbi,Arewa,Kebbi North,SD/061/KB
+Kebbi,Argungu,Kebbi North,SD/061/KB
+Kebbi,Augie,Kebbi North,SD/061/KB
+Kebbi,Bagudo,Kebbi North,SD/061/KB
+Kebbi,Birnin Kebbi,Kebbi Central,SD/062/KB
+Kebbi,Bunza,Kebbi Central,SD/062/KB
+Kebbi,Dandi,Kebbi North,SD/061/KB
+Kebbi,Fakai,Kebbi South,SD/063/KB
+Kebbi,Gwandu,Kebbi Central,SD/062/KB
+Kebbi,Jega,Kebbi North,SD/061/KB
+Kebbi,Kalgo,Kebbi Central,SD/062/KB
+Kebbi,Koko Besse,Kebbi Central,SD/062/KB
+Kebbi,Maiyama,Kebbi Central,SD/062/KB
+Kebbi,Ngaski,Kebbi South,SD/063/KB
+Kebbi,Sakaba,Kebbi South,SD/063/KB
+Kebbi,Shanga,Kebbi South,SD/063/KB
+Kebbi,Suru,Kebbi North,SD/061/KB
+Kebbi,Wasagu/Danko,Kebbi South,SD/063/KB
+Kebbi,Yauri,Kebbi South,SD/063/KB
+Kebbi,Zuru,Kebbi South,SD/063/KB
+Kogi,Adavi,Kogi Central,SD/064/KG
+Kogi,Ajaokuta,Kogi Central,SD/064/KG
+Kogi,Ankpa,Kogi East,SD/065/KG
+Kogi,Bassa,Kogi East,SD/065/KG
+Kogi,Dekina,Kogi East,SD/065/KG
+Kogi,Ibaji,Kogi East,SD/065/KG
+Kogi,Idah,Kogi East,SD/065/KG
+Kogi,Igalamela-Odolu,Kogi East,SD/065/KG
+Kogi,Ijumu,Kogi West,SD/066/KG
+Kogi,Kabba,Kogi West,SD/066/KG
+Kogi,Kogi,Kogi West,SD/066/KG
+Kogi,Lokoja,Kogi West,SD/066/KG
+Kogi,Mopamuro,Kogi West,SD/066/KG
+Kogi,Ofu,Kogi East,SD/065/KG
+Kogi,Ogori/Magongo,Kogi Central,SD/064/KG
+Kogi,Okehi,Kogi Central,SD/064/KG
+Kogi,Okene,Kogi Central,SD/064/KG
+Kogi,Olamaboro,Kogi East,SD/065/KG
+Kogi,Omala,Kogi East,SD/065/KG
+Kogi,Yagba East,Kogi West,SD/066/KG
+Kogi,Yagba West,Kogi West,SD/066/KG
+Kwara,Asa,Kwara Central,SD/068/KW
+Kwara,Baruten,Kwara North,SD/067/KW
+Kwara,Edu,Kwara North,SD/067/KW
+Kwara,Ekiti,Kwara South,SD/069/KW
+Kwara,Ifelodun,Kwara South,SD/069/KW
+Kwara,Ilorin East,Kwara Central,SD/068/KW
+Kwara,Ilorin South,Kwara Central,SD/068/KW
+Kwara,Ilorin West,Kwara Central,SD/068/KW
+Kwara,Irepodun,Kwara South,SD/069/KW
+Kwara,Isin,Kwara South,SD/069/KW
+Kwara,Kaiama,Kwara North,SD/067/KW
+Kwara,Moro,Kwara North,SD/067/KW
+Kwara,Offa,Kwara Central,SD/068/KW
+Kwara,Oke-Ero,Kwara South,SD/069/KW
+Kwara,Oyun,Kwara South,SD/069/KW
+Kwara,Patigi,Kwara North,SD/067/KW
+Lagos,Agege,Lagos West,SD/072/LA
+Lagos,Ajeromi/Ifelodun,Lagos West,SD/072/LA
+Lagos,Alimosho,Lagos West,SD/072/LA
+Lagos,Amuwo-Odofin,Lagos West,SD/072/LA
+Lagos,Apapa,Lagos Central,SD/070/LA
+Lagos,Badagry,Lagos West,SD/072/LA
+Lagos,Epe,Lagos East,SD/071/LA
+Lagos,Eti-Osa,Lagos Central,SD/070/LA
+Lagos,Ibeju-Lekki,Lagos East,SD/071/LA
+Lagos,Ifako-Ijaye,Lagos West,SD/072/LA
+Lagos,Ikeja,Lagos West,SD/072/LA
+Lagos,Ikorodu,Lagos East,SD/071/LA
+Lagos,Kosofe,Lagos East,SD/071/LA
+Lagos,Lagos Island,Lagos Central,SD/070/LA
+Lagos,Lagos Mainland,Lagos Central,SD/070/LA
+Lagos,Mushin,Lagos West,SD/072/LA
+Lagos,Ojo,Lagos West,SD/072/LA
+Lagos,Oshodi/Isolo,Lagos West,SD/072/LA
+Lagos,Shomolu,Lagos East,SD/071/LA
+Lagos,Surulere,Lagos Central,SD/070/LA
+Nassarawa,Akawanga,Nassarawa North,SD/073/NW
+Nassarawa,Awe,Nassarawa South,SD/075/NW
+Nassarawa,Doma,Nassarawa South,SD/075/NW
+Nassarawa,Karu,Nassarawa West,SD/074/NW
+Nassarawa,Keana,Nassarawa South,SD/075/NW
+Nassarawa,Keffi,Nassarawa West,SD/074/NW
+Nassarawa,Kokona,Nassarawa West,SD/074/NW
+Nassarawa,Lafia,Nassarawa South,SD/075/NW
+Nassarawa,Nassarawa,Nassarawa West,SD/074/NW
+Nassarawa,Nassarawa Eggon,Nassarawa North,SD/073/NW
+Nassarawa,Obi,Nassarawa South,SD/075/NW
+Nassarawa,Toto,Nassarawa West,SD/074/NW
+Nassarawa,Wamba,Nassarawa North,SD/073/NW
+Niger,Agaie,Niger South,SD/078/NG
+Niger,Agwara,Niger North,SD/077/NG
+Niger,Batagi,Niger South,SD/078/NG
+Niger,Bida,Niger South,SD/078/NG
+Niger,Borgu,Niger North,SD/077/NG
+Niger,Bosso,Niger East,SD/076/NG
+Niger,Chachanga,Niger East,SD/076/NG
+Niger,Edati-Idati,Niger South,SD/078/NG
+Niger,Gurara,Niger East,SD/076/NG
+Niger,Katcha,Niger South,SD/078/NG
+Niger,Kontogora,Niger North,SD/077/NG
+Niger,Lapai,Niger South,SD/078/NG
+Niger,Lavun,Niger South,SD/078/NG
+Niger,Mariga,Niger North,SD/077/NG
+Niger,Mashegu Magama,Niger North,SD/077/NG
+Niger,Mokwa,Niger South,SD/078/NG
+Niger,Muya,Niger East,SD/076/NG
+Niger,Paikoro,Niger East,SD/076/NG
+Niger,Rafi,Niger East,SD/076/NG
+Niger,Rijau,Niger North,SD/077/NG
+Niger,Shiroro,Niger East,SD/076/NG
+Niger,Suleja,Niger East,SD/076/NG
+Niger,Tafa,Niger East,SD/076/NG
+Niger,Wushishi,Niger North,SD/077/NG
+Ogun,Abeokuta North,Ogun Central,SD/079/OG
+Ogun,Abeokuta South,Ogun Central,SD/079/OG
+Ogun,Ado-Odo/Ota,Ogun West,SD/081/OG
+Ogun,Egbado North,Ogun West,SD/081/OG
+Ogun,Egbado South,Ogun West,SD/081/OG
+Ogun,Ewekoro,Ogun Central,SD/079/OG
+Ogun,Ifo,Ogun Central,SD/079/OG
+Ogun,Ijebu East,Ogun East,SD/080/OG
+Ogun,Ijebu North,Ogun East,SD/080/OG
+Ogun,Ijebu North East,Ogun East,SD/080/OG
+Ogun,Ijebu-Ode,Ogun East,SD/080/OG
+Ogun,Ikenne,Ogun East,SD/080/OG
+Ogun,Imeko Afon,Ogun West,SD/081/OG
+Ogun,Ipokia,Ogun West,SD/081/OG
+Ogun,Obafemi/Owode,Ogun Central,SD/079/OG
+Ogun,Odeda,Ogun Central,SD/079/OG
+Ogun,Odogbolu,Ogun East,SD/080/OG
+Ogun,Ogun Waterside,Ogun East,SD/080/OG
+Ogun,Remo North,Ogun East,SD/080/OG
+Ogun,Sagamu,Ogun East,SD/080/OG
+Ondo,Akoko North East,Ondo North,SD/082/OD
+Ondo,Akoko North West,Ondo North,SD/082/OD
+Ondo,Akoko South East,Ondo North,SD/082/OD
+Ondo,Akoko South West,Ondo North,SD/082/OD
+Ondo,Akure North,Ondo Central,SD/083/OD
+Ondo,Akure South,Ondo Central,SD/083/OD
+Ondo,Ese-Odo,Ondo South,SD/084/OD
+Ondo,Idanre,Ondo Central,SD/083/OD
+Ondo,Ifedore,Ondo Central,SD/083/OD
+Ondo,Ilaje,Ondo South,SD/084/OD
+Ondo,Ileoluji/Okeigbo,Ondo South,SD/084/OD
+Ondo,Irele,Ondo South,SD/084/OD
+Ondo,Odigbo,Ondo South,SD/084/OD
+Ondo,Okitipupa,Ondo South,SD/084/OD
+Ondo,Ondo East,Ondo Central,SD/083/OD
+Ondo,Ondo West,Ondo Central,SD/083/OD
+Ondo,Ose,Ondo North,SD/082/OD
+Ondo,Owo,Ondo North,SD/082/OD
+Osun,Atakunmosa East,Osun East,SD/086/OS
+Osun,Atakunmosa West,Osun East,SD/086/OS
+Osun,Ayadaade,Osun West,SD/087/OS
+Osun,Ayedire,Osun West,SD/087/OS
+Osun,Bolowaduro,Osun Central,SD/085/OS
+Osun,Boripe,Osun Central,SD/085/OS
+Osun,Ede North,Osun West,SD/087/OS
+Osun,Ede South,Osun West,SD/087/OS
+Osun,Egbedore,Osun West,SD/087/OS
+Osun,Ejigbo,Osun West,SD/087/OS
+Osun,Ife Central,Osun East,SD/086/OS
+Osun,Ife East,Osun East,SD/086/OS
+Osun,Ife North,Osun East,SD/086/OS
+Osun,Ife South,Osun East,SD/086/OS
+Osun,Ifedayo,Osun Central,SD/085/OS
+Osun,Ifelodun,Osun Central,SD/085/OS
+Osun,Ila,Osun Central,SD/085/OS
+Osun,Ilesa East,Osun East,SD/086/OS
+Osun,Ilesa West,Osun East,SD/086/OS
+Osun,Irepodun,Osun Central,SD/085/OS
+Osun,Irewole,Osun West,SD/087/OS
+Osun,Isokan,Osun West,SD/087/OS
+Osun,Iwo,Osun West,SD/087/OS
+Osun,Obokun,Osun East,SD/086/OS
+Osun,Odo-Otin,Osun Central,SD/085/OS
+Osun,Ola-Oluwa,Osun West,SD/087/OS
+Osun,Olorunda,Osun Central,SD/085/OS
+Osun,Oriade,Osun East,SD/086/OS
+Osun,Orolu,Osun Central,SD/085/OS
+Osun,Osogbo,Osun Central,SD/085/OS
+Oyo,Afijio,Oyo Central,SD/088/OY
+Oyo,Akinyele,Oyo Central,SD/088/OY
+Oyo,Atiba,Oyo Central,SD/088/OY
+Oyo,Atigbo,Oyo North,SD/089/OY
+Oyo,Egbeda,Oyo Central,SD/088/OY
+Oyo,Ibadan North,Oyo South,SD/090/OY
+Oyo,Ibadan North East,Oyo South,SD/090/OY
+Oyo,Ibadan North West,Oyo South,SD/090/OY
+Oyo,Ibadan South East,Oyo South,SD/090/OY
+Oyo,Ibadan South West,Oyo South,SD/090/OY
+Oyo,Ibarapa Central,Oyo South,SD/090/OY
+Oyo,Ibarapa East,Oyo South,SD/090/OY
+Oyo,Ibarapa North,Oyo South,SD/090/OY
+Oyo,Ido,Oyo South,SD/090/OY
+Oyo,Irepo,Oyo North,SD/089/OY
+Oyo,Iseyin,Oyo North,SD/089/OY
+Oyo,Itesiwaju,Oyo North,SD/089/OY
+Oyo,Iwajowa,Oyo North,SD/089/OY
+Oyo,Kajola,Oyo North,SD/089/OY
+Oyo,Lagelu,Oyo Central,SD/088/OY
+Oyo,Ogbomosho North,Oyo North,SD/089/OY
+Oyo,Ogbomosho South,Oyo North,SD/089/OY
+Oyo,Ogo Oluwa,Oyo Central,SD/088/OY
+Oyo,Olorunsogo,Oyo North,SD/089/OY
+Oyo,Oluyole,Oyo Central,SD/088/OY
+Oyo,Ona-Ara,Oyo Central,SD/088/OY
+Oyo,Oorelope,Oyo North,SD/089/OY
+Oyo,Orire,Oyo North,SD/089/OY
+Oyo,Oyo East,Oyo Central,SD/088/OY
+Oyo,Oyo West,Oyo Central,SD/088/OY
+Oyo,Saki East,Oyo North,SD/089/OY
+Oyo,Saki West,Oyo North,SD/089/OY
+Oyo,Surulere,Oyo Central,SD/088/OY
+Plateau,Barkin Ladi,Plateau North,SD/093/PL
+Plateau,Bassa,Plateau North,SD/093/PL
+Plateau,Bokkos,Plateau Central,SD/092/PL
+Plateau,Jos East,Plateau North,SD/093/PL
+Plateau,Jos North,Plateau North,SD/093/PL
+Plateau,Jos South,Plateau North,SD/093/PL
+Plateau,Kanam,Plateau Central,SD/092/PL
+Plateau,Kanke,Plateau Central,SD/092/PL
+Plateau,Lantang North,Plateau South,SD/091/PL
+Plateau,Lantang South,Plateau South,SD/091/PL
+Plateau,Mangu,Plateau Central,SD/092/PL
+Plateau,Mikang,Plateau South,SD/091/PL
+Plateau,Pankshin,Plateau Central,SD/092/PL
+Plateau,Qua’An Pan,Plateau South,SD/091/PL
+Plateau,Riyom,Plateau North,SD/093/PL
+Plateau,Shendam,Plateau South,SD/091/PL
+Plateau,Wase,Plateau South,SD/091/PL
+Rivers,Abua-Odual,Rivers West,SD/096/RV
+Rivers,Ahoada East,Rivers West,SD/096/RV
+Rivers,Ahoada West,Rivers West,SD/096/RV
+Rivers,Akuku-Toru,Rivers West,SD/096/RV
+Rivers,Andoni,Rivers South East,SD/095/RV
+Rivers,Asari-Toru,Rivers West,SD/096/RV
+Rivers,Bonny,Rivers West,SD/096/RV
+Rivers,Degema,Rivers West,SD/096/RV
+Rivers,Eleme,Rivers South East,SD/095/RV
+Rivers,Emohua,Rivers East,SD/094/RV
+Rivers,Etche,Rivers East,SD/094/RV
+Rivers,Gokana,Rivers South East,SD/095/RV
+Rivers,Ikwerre,Rivers East,SD/094/RV
+Rivers,Khana,Rivers South East,SD/095/RV
+Rivers,Obio Akpor,Rivers East,SD/094/RV
+Rivers,Ogba/Egbema/Ndoni,Rivers West,SD/096/RV
+Rivers,Ogu Bolo,Rivers East,SD/094/RV
+Rivers,Okirika,Rivers East,SD/094/RV
+Rivers,Omuma,Rivers East,SD/094/RV
+Rivers,Opobo/Nkoro,Rivers South East,SD/095/RV
+Rivers,Oyigbo,Rivers South East,SD/095/RV
+Rivers,Port Harcourt,Rivers East,SD/094/RV
+Rivers,Tai,Rivers South East,SD/095/RV
+Sokoto,Binji,Sokoto North,SD/098/SO
+Sokoto,Bodinga,Sokoto South,SD/099/SO
+Sokoto,Dange Shuni,Sokoto South,SD/099/SO
+Sokoto,Gada,Sokoto East,SD/097/SO
+Sokoto,Goronyo,Sokoto East,SD/097/SO
+Sokoto,Gudu,Sokoto North,SD/098/SO
+Sokoto,Gwadabawa,Sokoto East,SD/097/SO
+Sokoto,Illela,Sokoto East,SD/097/SO
+Sokoto,Isa,Sokoto East,SD/097/SO
+Sokoto,Kebbe,Sokoto South,SD/099/SO
+Sokoto,Kware,Sokoto North,SD/098/SO
+Sokoto,Rabah,Sokoto East,SD/097/SO
+Sokoto,Sabon Birni,Sokoto East,SD/097/SO
+Sokoto,Shagari,Sokoto South,SD/099/SO
+Sokoto,Silame,Sokoto North,SD/098/SO
+Sokoto,Sokoto North,Sokoto North,SD/098/SO
+Sokoto,Sokoto South,Sokoto North,SD/098/SO
+Sokoto,Tambuwa,Sokoto South,SD/099/SO
+Sokoto,Tangaza,Sokoto North,SD/098/SO
+Sokoto,Tureta,Sokoto South,SD/099/SO
+Sokoto,Wamakko,Sokoto North,SD/098/SO
+Sokoto,Wurno,Sokoto East,SD/097/SO
+Sokoto,Yabo,Sokoto South,SD/099/SO
+Taraba,Ardo-Kola,Taraba North,SD/102/TR
+Taraba,Bali,Taraba Central,SD/101/TR
+Taraba,Donga,Taraba South,SD/100/TR
+Taraba,Gashaka,Taraba Central,SD/101/TR
+Taraba,Gassol,Taraba Central,SD/101/TR
+Taraba,Ibi,Taraba South,SD/100/TR
+Taraba,Jalingo,Taraba North,SD/102/TR
+Taraba,Karim-Lamido,Taraba North,SD/102/TR
+Taraba,Kurmi,Taraba Central,SD/101/TR
+Taraba,Lau,Taraba North,SD/102/TR
+Taraba,Sardauna,Taraba Central,SD/101/TR
+Taraba,Takum,Taraba South,SD/100/TR
+Taraba,Ussa,Taraba South,SD/100/TR
+Taraba,Wukari,Taraba South,SD/100/TR
+Taraba,Yorro,Taraba North,SD/102/TR
+Taraba,Zing,Taraba North,SD/102/TR
+Yobe,Bade,Yobe North,SD/104/YB
+Yobe,Bursari,Yobe East,SD/103/YB
+Yobe,Damaturu,Yobe South,SD/105/YB
+Yobe,Fika,Yobe South,SD/105/YB
+Yobe,Fune,Yobe South,SD/105/YB
+Yobe,Geidam,Yobe East,SD/103/YB
+Yobe,Gujba,Yobe East,SD/103/YB
+Yobe,Gulani,Yobe East,SD/103/YB
+Yobe,Jakusko,Yobe North,SD/104/YB
+Yobe,Karasuwa,Yobe North,SD/104/YB
+Yobe,Machina,Yobe North,SD/104/YB
+Yobe,Nangere,Yobe South,SD/105/YB
+Yobe,Nguru,Yobe North,SD/104/YB
+Yobe,Potiskum,Yobe South,SD/105/YB
+Yobe,Tarmuwa,Yobe East,SD/103/YB
+Yobe,Yunusari,Yobe East,SD/103/YB
+Yobe,Yusufari,Yobe North,SD/104/YB
+Zamfara,Anka,Zamfara West,SD/108/ZF
+Zamfara,Bakura,Zamfara West,SD/108/ZF
+Zamfara,Birnin Magaji,Zamfara North,SD/106/ZF
+Zamfara,Bukkuyum,Zamfara West,SD/108/ZF
+Zamfara,Bungudu,Zamfara Central,SD/107/ZF
+Zamfara,Gummi,Zamfara West,SD/108/ZF
+Zamfara,Gusau,Zamfara Central,SD/107/ZF
+Zamfara,K/Namoda,Zamfara North,SD/106/ZF
+Zamfara,Maradun,Zamfara West,SD/108/ZF
+Zamfara,Maru,Zamfara Central,SD/107/ZF
+Zamfara,Shinkafi,Zamfara North,SD/106/ZF
+Zamfara,T/Mafara,Zamfara North,SD/106/ZF
+Zamfara,Tsafe,Zamfara Central,SD/107/ZF
+Zamfara,Zurmi,Zamfara North,SD/106/ZF
+,Aba North,Abia South,SD/003/AB
+,Aba South,Abia South,SD/003/AB
+,Arochukwu,Abia North,SD/001/AB
+,Bende,Abia North,SD/001/AB
+,Ikwuano,Abia Central,SD/002/AB
+,Isiala Ngwa North,Abia Central,SD/002/AB
+,Isiala Ngwa South,Abia Central,SD/002/AB
+,Isukwuato,Abia North,SD/001/AB
+,Obingwa,Abia South,SD/003/AB
+,Ohafia,Abia North,SD/001/AB
+,Ugwunagbo,Abia South,SD/003/AB
+,Ukwa East,Abia South,SD/003/AB
+,Ukwa West & Osisioma,Abia South,SD/003/AB
+,Umuahia North,Abia Central,SD/002/AB
+,Umuahia South,Abia Central,SD/002/AB
+,Umunneochi,Abia North,SD/001/AB
